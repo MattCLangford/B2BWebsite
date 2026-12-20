@@ -2,111 +2,206 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Microsoft 365 Automation &amp; AI Integration for SMEs</title>
-  <meta name="description" content="Connect Microsoft 365 to the software you already use. Tell us about one repetitive task and get a practical automation review by email.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Joined Up · Microsoft 365, automation &amp; AI for growing businesses</title>
+  <meta name="description" content="Joined Up connects Microsoft 365 with the software you already use and adds AI where it helps, so growing businesses spend less time on data entry, reporting and follow-ups.">
+  <meta name="theme-color" content="#0A0B0F">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="font" type="font/woff2" href="inter.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-serif-italic.woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="page">
-    <header class="wrap header">
-      <img class="mark" src="favicon.svg" width="52" height="43" alt="">
-      <nav aria-label="Main">
-        <button type="button" class="nav-link" data-open="process" aria-haspopup="dialog">How it works</button>
-        <button type="button" class="nav-link" data-open="questions" aria-haspopup="dialog">FAQs</button>
-        <button type="button" class="button contact" data-open="review" aria-haspopup="dialog">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
-          Get in touch
-        </button>
-      </nav>
-    </header>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Joined Up, back to top">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="bm" x1="16" y1="46" x2="46" y2="18" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2EFE8"/><stop offset="1" stop-color="#FFB547"/></linearGradient></defs>
+        <path d="M20 44 44 20" stroke="url(#bm)" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="20" cy="44" r="8" fill="#F2EFE8"/><circle cx="44" cy="20" r="8" fill="#FFB547"/>
+      </svg>
+      <span>Joined Up</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#story">The journey</a>
+      <a href="#process">How we work</a>
+      <a class="pill" href="#review">Free review</a>
+    </nav>
+  </header>
 
-    <main class="wrap hero">
-      <div class="copy">
-        <div class="eyebrow">
-          <span class="ms" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          Microsoft 365 automation &amp; AI
+  <main id="top">
+    <!-- The journey: one pinned visual that moves from disconnected to joined up as you scroll. -->
+    <section class="story" id="story" aria-label="From disconnected to joined up">
+      <div class="stage">
+        <canvas class="journey" aria-hidden="true"></canvas>
+        <div class="phase" aria-hidden="true"><span class="dot"></span><span class="phase-label">Before</span></div>
+
+        <div class="beats">
+          <article class="beat beat-hero" data-from="0" data-to="0.11">
+            <p class="kicker">Microsoft 365 · automation · AI</p>
+            <h1>Your business runs on more <em>effort</em> than it should.</h1>
+            <p class="lede">Scroll to see where the time goes, and how to get it back.</p>
+            <span class="scroll-cue" aria-hidden="true"><i></i></span>
+          </article>
+
+          <article class="beat" data-from="0.13" data-to="0.27">
+            <p class="kicker bad">Duplicated</p>
+            <h2>The same customer, in five different places.</h2>
+            <p>Every system keeps its own copy. None of them quite agree, so someone has to work out which one is right.</p>
+          </article>
+
+          <article class="beat" data-from="0.29" data-to="0.41">
+            <p class="kicker bad">Out of date</p>
+            <h2>By the time it reaches the report, it’s already old.</h2>
+            <p>Numbers get exported, pasted and emailed around. Decisions get made on last week’s version of the truth.</p>
+          </article>
+
+          <article class="beat" data-from="0.43" data-to="0.55">
+            <p class="kicker bad">Done by hand</p>
+            <h2>Your best people, working as copy and paste.</h2>
+            <p>Re-keying orders, chasing approvals, updating spreadsheets. Hours every week that nobody hired them to do.</p>
+          </article>
+
+          <article class="beat beat-turn" data-from="0.57" data-to="0.65">
+            <h2>It doesn’t have to work <em>like this.</em></h2>
+          </article>
+
+          <article class="beat" data-from="0.67" data-to="0.79">
+            <p class="kicker good">Joined up</p>
+            <h2>One record. Every system. Always current.</h2>
+            <p>We connect Microsoft 365 with the software you already use, so information is entered once and kept up to date everywhere.</p>
+          </article>
+
+          <article class="beat" data-from="0.81" data-to="1">
+            <p class="kicker good">People, powered by AI</p>
+            <h2>Your team, back on the work that <em>matters.</em></h2>
+            <p>AI handles the reading, sorting and first drafts. Your people check, decide and look after customers, with the busywork off their plate.</p>
+          </article>
         </div>
-        <h1>Connected systems.<br><span>Less busywork.</span></h1>
-        <p class="intro">
-          We help small and medium-sized businesses connect their apps and use AI to cut time spent on data entry, reporting and follow-ups.
-        </p>
-        <div class="actions">
-          <button type="button" class="button primary" data-open="review" aria-haspopup="dialog">Request a review</button>
-          <button type="button" class="button secondary" data-open="examples" aria-haspopup="dialog">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
-            See examples
-          </button>
+      </div>
+    </section>
+
+    <!-- Core Focus -->
+    <section class="purpose" aria-label="Why we exist">
+      <div class="purpose-pin">
+        <p class="kicker good">Why we exist</p>
+        <p class="purpose-text" data-words>We bring growing businesses the value of technology they can’t build on their own.</p>
+        <p class="purpose-niche">Connecting Microsoft 365 with the rest of your software, and adding AI where it actually helps.</p>
+      </div>
+    </section>
+
+    <!-- 3 Uniques -->
+    <section class="section uniques" aria-labelledby="uniques-title">
+      <div class="wrap">
+        <p class="kicker good" data-reveal>Why Joined Up</p>
+        <h2 id="uniques-title" class="section-title" data-reveal>Three things you won’t get <em>elsewhere.</em></h2>
+        <div class="cards">
+          <article class="card" data-reveal>
+            <span class="num">01</span>
+            <h3>Your process first</h3>
+            <p>We start with how your business actually works, not with a product to sell you.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="num">02</span>
+            <h3>Microsoft 365 and AI, under one roof</h3>
+            <p>One partner for the connections and the intelligence, explained in plain English.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="num">03</span>
+            <h3>Small wins, fast</h3>
+            <p>One working improvement at a time, so you see value in weeks, not after a six-month project.</p>
+          </article>
         </div>
-        <p class="reassurance">
-          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-          We’ll review your workflow by email. No call needed.
-        </p>
       </div>
-      <div class="art">
-        <img src="integrations.webp" width="1402" height="1122" fetchpriority="high"
-          alt="Microsoft 365 connected to Outlook, Teams, Excel and SharePoint">
+    </section>
+
+    <!-- Proven Process -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="wrap process-grid">
+        <div class="process-intro">
+          <p class="kicker good" data-reveal>Our proven process</p>
+          <h2 id="process-title" class="section-title" data-reveal>The Joined Up <em>Path.</em></h2>
+          <p class="section-lede" data-reveal>Six steps from scattered systems to a business that runs itself where it should, and leaves people in charge where it matters.</p>
+        </div>
+        <ol class="path">
+          <li class="step"><span class="step-num">1</span><div><h3>Review <span class="tag">Free</span></h3><p>Tell us about one task that eats your time. We review it and reply by email with a practical starting point. No call needed.</p></div></li>
+          <li class="step"><span class="step-num">2</span><div><h3>Map</h3><p>We map how information moves between your people and systems, and agree the changes worth making first.</p></div></li>
+          <li class="step"><span class="step-num">3</span><div><h3>Connect</h3><p>We link Microsoft 365 with your CRM, accounts and other tools so data is entered once and shared everywhere.</p></div></li>
+          <li class="step"><span class="step-num">4</span><div><h3>Automate</h3><p>Repetitive steps run on their own: routing, updating, reminding and reporting.</p></div></li>
+          <li class="step"><span class="step-num">5</span><div><h3>Empower</h3><p>We add AI where it genuinely helps, and train your team to use it with confidence.</p></div></li>
+          <li class="step"><span class="step-num">6</span><div><h3>Improve</h3><p>We measure the time saved, keep everything running and find the next win.</p></div></li>
+        </ol>
       </div>
-    </main>
+    </section>
 
-    <footer class="wrap integrations">
-      <h2>Tools we work with</h2>
-      <ul>
-        <li><img src="apps/outlook.svg" width="40" height="40" alt="">Outlook</li>
-        <li><img src="apps/teams.svg" width="40" height="40" alt="">Teams</li>
-        <li><img src="apps/excel.svg" width="40" height="40" alt="">Excel</li>
-        <li><img src="apps/sharepoint.svg" width="40" height="40" alt="">SharePoint</li>
-        <li><img src="apps/power-automate.svg" width="40" height="40" alt="">Power Automate</li>
-        <li><img src="apps/copilot.svg" width="40" height="40" alt="">Copilot</li>
-      </ul>
-    </footer>
-  </div>
-
-  <dialog id="modal" aria-labelledby="panel-title">
-    <div class="panel">
-      <button type="button" class="close" data-close aria-label="Close">
-        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-      </button>
-      <h2 id="panel-title"></h2>
-
-      <ol class="info-list" data-panel="process" data-title="How it works" hidden>
-        <li><span class="step">1</span><div><h3>Describe one task</h3><p>Tell us what slows your team down, which tools you use and how often you repeat the work.</p></div></li>
-        <li><span class="step">2</span><div><h3>We investigate</h3><p>We look at how your systems could connect, which steps could run automatically and where a person should stay involved.</p></div></li>
-        <li><span class="step">3</span><div><h3>Get a reply by email</h3><p>We share a suggested starting point and any questions that still need answering. You can decide if a call would be helpful.</p></div></li>
-      </ol>
-
-      <ul class="info-list" data-panel="examples" data-title="Examples of automation" hidden>
-        <li><img src="apps/outlook.svg" width="36" height="36" alt=""><div><h3>Follow up on new enquiries</h3><p>When an enquiry lands in Outlook, add it to your sales system, assign an owner in Teams and draft a reply for them to check.</p></div></li>
-        <li><img src="apps/sharepoint.svg" width="36" height="36" alt=""><div><h3>Route invoices for approval</h3><p>Save invoices to SharePoint, use AI to extract the supplier and amount, then send them to the right person for approval.</p></div></li>
-        <li><img src="apps/excel.svg" width="36" height="36" alt=""><div><h3>Prepare a weekly sales update</h3><p>Bring order data into Excel, flag changes since last week and draft a summary for your team to review before sharing it.</p></div></li>
-      </ul>
-
-      <div class="questions" data-panel="questions" data-title="Frequently asked questions" hidden>
-        <details>
-          <summary>Do we need to use Microsoft 365?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <p>Our focus is on small and medium-sized businesses that use Microsoft 365 alongside other software. It’s fine if just one step of your process happens in a Microsoft app.</p>
-        </details>
-        <details>
-          <summary>Can you connect our existing software?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <p>Tell us which CRM, accounting package or other tools you use. We’ll look at the connections they support and flag any gaps or extra licences before suggesting a solution.</p>
-        </details>
-        <details>
-          <summary>Do we need AI for every task?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <p>No. A fixed rule can often handle tasks such as routing an approval. AI can help when a task involves reading documents, classifying messages or drafting a response for someone to check.</p>
-        </details>
-        <details>
-          <summary>Will you need access to our systems?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <p>No access is needed for the initial review. A general description is enough. Please leave out passwords, customer details and confidential information.</p>
-        </details>
+    <!-- Guarantee -->
+    <section class="section guarantee" aria-labelledby="guarantee-title">
+      <div class="wrap">
+        <div class="seal-card" data-reveal>
+          <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 6" stroke-linecap="round"/>
+            <circle cx="60" cy="60" r="44" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="m42 61 12 12 25-27" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <p class="kicker good">Our guarantee</p>
+          <h2 id="guarantee-title">The Worth-It <em>Guarantee.</em></h2>
+          <p>Before we build anything, we agree how much time it should save. If your first automation doesn’t deliver that, we keep working on it at no extra cost until it does.</p>
+        </div>
       </div>
+    </section>
 
-      <div data-panel="review" data-title="Request a workflow review" hidden>
-        <div class="request">
-          <p>Describe one task you’d like to simplify. We’ll look into it and reply by email.</p>
-          <!-- Enquiries are sent by Formspree (formspree.io) to the inbox set on this form. -->
+    <!-- Core Values -->
+    <section class="section values" aria-labelledby="values-title">
+      <div class="wrap">
+        <p class="kicker good" data-reveal>What we stand for</p>
+        <h2 id="values-title" class="visually-hidden">Our values</h2>
+        <ul class="value-list">
+          <li class="value"><h3>Simplify.</h3><p>If it’s complicated, it isn’t finished. We remove steps before we automate them.</p></li>
+          <li class="value"><h3>Systemise.</h3><p>Good work shouldn’t depend on someone remembering. We build processes that run the same way every time.</p></li>
+          <li class="value"><h3>Only what’s <em>worth it.</em></h3><p>We’ll tell you when something isn’t worth automating. Every change has to earn its place.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Target market -->
+    <section class="section fit" aria-labelledby="fit-title">
+      <div class="wrap fit-grid">
+        <div>
+          <p class="kicker good" data-reveal>Who we help</p>
+          <h2 id="fit-title" class="section-title" data-reveal>Built for growing <em>UK businesses.</em></h2>
+        </div>
+        <ul class="checks">
+          <li data-reveal><span class="tick" aria-hidden="true"></span>10 to 150 people</li>
+          <li data-reveal><span class="tick" aria-hidden="true"></span>Already using Microsoft 365</li>
+          <li data-reveal><span class="tick" aria-hidden="true"></span>Running three or more other systems, such as a CRM, accounts or job management</li>
+          <li data-reveal><span class="tick" aria-hidden="true"></span>Growth held back by admin</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Founder -->
+    <section class="section founder" aria-labelledby="founder-title">
+      <div class="wrap founder-grid" data-reveal>
+        <div class="portrait" aria-hidden="true"><span>M</span></div>
+        <div>
+          <p class="kicker good">Who you’ll work with</p>
+          <h2 id="founder-title">Hi, I’m <em>Matt.</em></h2>
+          <p>I started Joined Up to give growing businesses the joined-up systems and practical AI that bigger companies take for granted. When you send a request, I’m the one who reads it and replies.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action + form -->
+    <section class="section cta" id="review" aria-labelledby="review-title">
+      <div class="wrap cta-grid">
+        <div class="cta-copy">
+          <p class="kicker good">Step one of the path</p>
+          <h2 id="review-title" class="section-title">Start with <em>one task.</em></h2>
+          <p class="section-lede">Tell us about one repetitive job. We’ll review it and reply by email with a practical starting point. It’s free, and there’s no call needed.</p>
+        </div>
+
+        <div class="form-card">
           <form id="review-form" action="https://formspree.io/f/moewkjak" method="POST">
             <input type="hidden" name="_subject" value="New workflow review request">
             <div class="field-row">
@@ -124,26 +219,31 @@
               <input name="tools" placeholder="Outlook, Excel, Xero…" maxlength="250">
             </label>
             <label>What do you do manually, and how often?
-              <textarea name="workflow" required maxlength="2000" rows="3" placeholder="Every week we copy orders from emails into a spreadsheet…"></textarea>
+              <textarea name="workflow" required maxlength="2000" rows="4" placeholder="Every week we copy orders from emails into a spreadsheet…"></textarea>
             </label>
             <input type="text" name="_gotcha" hidden autocomplete="off" tabindex="-1" aria-hidden="true">
             <p class="privacy">We’ll use your details only to review and respond to this enquiry. Please leave out passwords and sensitive information.</p>
-            <p role="alert" id="form-error" hidden></p>
-            <button type="submit" class="button primary">
-              <svg class="spinner" hidden xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+            <p role="alert" class="form-error" hidden></p>
+            <button type="submit" class="button">
+              <svg class="spinner" hidden viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
               <span class="label">Send request</span>
             </button>
           </form>
-        </div>
-        <div class="confirmation" role="status" hidden>
-          <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-          <p>Thanks for sharing your workflow. We’ll look into the tools you use and email you with our initial thoughts or any follow-up questions.</p>
-          <button type="button" class="button primary" data-close>Done</button>
+          <div class="confirmation" role="status" hidden>
+            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            <h3>Request received</h3>
+            <p>Thanks for sharing your workflow. We’ll look into the tools you use and email you with our initial thoughts or any follow-up questions.</p>
+          </div>
         </div>
       </div>
+    </section>
+  </main>
 
-      <button type="button" class="button primary panel-action" data-open="review">Request a review</button>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Joined Up</span>
+      <span>Microsoft 365, automation &amp; AI for growing businesses</span>
     </div>
-  </dialog>
+  </footer>
 </body>
 </html>
