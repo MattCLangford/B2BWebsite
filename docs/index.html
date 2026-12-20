@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Microsoft 365 Automation &amp; AI Integration for SMEs</title>
+  <meta name="description" content="Connect Microsoft 365 to the software you already use. Tell us about one repetitive task and get a practical automation review by email.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="inter.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="wrap header">
+      <img class="mark" src="favicon.svg" width="52" height="43" alt="">
+      <nav aria-label="Main">
+        <button type="button" class="nav-link" data-open="process" aria-haspopup="dialog">How it works</button>
+        <button type="button" class="nav-link" data-open="questions" aria-haspopup="dialog">FAQs</button>
+        <button type="button" class="button contact" data-open="review" aria-haspopup="dialog">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+          Get in touch
+        </button>
+      </nav>
+    </header>
+
+    <main class="wrap hero">
+      <div class="copy">
+        <div class="eyebrow">
+          <span class="ms" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          Microsoft 365 automation &amp; AI
+        </div>
+        <h1>Connected systems.<br><span>Less busywork.</span></h1>
+        <p class="intro">
+          We help small and medium-sized businesses connect their apps and use AI to cut time spent on data entry, reporting and follow-ups.
+        </p>
+        <div class="actions">
+          <button type="button" class="button primary" data-open="review" aria-haspopup="dialog">Request a review</button>
+          <button type="button" class="button secondary" data-open="examples" aria-haspopup="dialog">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+            See examples
+          </button>
+        </div>
+        <p class="reassurance">
+          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          We’ll review your workflow by email. No call needed.
+        </p>
+      </div>
+      <div class="art">
+        <img src="integrations.webp" width="1402" height="1122" fetchpriority="high"
+          alt="Microsoft 365 connected to Outlook, Teams, Excel and SharePoint">
+      </div>
+    </main>
+
+    <footer class="wrap integrations">
+      <h2>Tools we work with</h2>
+      <ul>
+        <li><img src="apps/outlook.svg" width="40" height="40" alt="">Outlook</li>
+        <li><img src="apps/teams.svg" width="40" height="40" alt="">Teams</li>
+        <li><img src="apps/excel.svg" width="40" height="40" alt="">Excel</li>
+        <li><img src="apps/sharepoint.svg" width="40" height="40" alt="">SharePoint</li>
+        <li><img src="apps/power-automate.svg" width="40" height="40" alt="">Power Automate</li>
+        <li><img src="apps/copilot.svg" width="40" height="40" alt="">Copilot</li>
+      </ul>
+    </footer>
+  </div>
+
+  <dialog id="modal" aria-labelledby="panel-title">
+    <div class="panel">
+      <button type="button" class="close" data-close aria-label="Close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <h2 id="panel-title"></h2>
+
+      <ol class="info-list" data-panel="process" data-title="How it works" hidden>
+        <li><span class="step">1</span><div><h3>Describe one task</h3><p>Tell us what slows your team down, which tools you use and how often you repeat the work.</p></div></li>
+        <li><span class="step">2</span><div><h3>We investigate</h3><p>We look at how your systems could connect, which steps could run automatically and where a person should stay involved.</p></div></li>
+        <li><span class="step">3</span><div><h3>Get a reply by email</h3><p>We share a suggested starting point and any questions that still need answering. You can decide if a call would be helpful.</p></div></li>
+      </ol>
+
+      <ul class="info-list" data-panel="examples" data-title="Examples of automation" hidden>
+        <li><img src="apps/outlook.svg" width="36" height="36" alt=""><div><h3>Follow up on new enquiries</h3><p>When an enquiry lands in Outlook, add it to your sales system, assign an owner in Teams and draft a reply for them to check.</p></div></li>
+        <li><img src="apps/sharepoint.svg" width="36" height="36" alt=""><div><h3>Route invoices for approval</h3><p>Save invoices to SharePoint, use AI to extract the supplier and amount, then send them to the right person for approval.</p></div></li>
+        <li><img src="apps/excel.svg" width="36" height="36" alt=""><div><h3>Prepare a weekly sales update</h3><p>Bring order data into Excel, flag changes since last week and draft a summary for your team to review before sharing it.</p></div></li>
+      </ul>
+
+      <div class="questions" data-panel="questions" data-title="Frequently asked questions" hidden>
+        <details>
+          <summary>Do we need to use Microsoft 365?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p>Our focus is on small and medium-sized businesses that use Microsoft 365 alongside other software. It’s fine if just one step of your process happens in a Microsoft app.</p>
+        </details>
+        <details>
+          <summary>Can you connect our existing software?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p>Tell us which CRM, accounting package or other tools you use. We’ll look at the connections they support and flag any gaps or extra licences before suggesting a solution.</p>
+        </details>
+        <details>
+          <summary>Do we need AI for every task?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p>No. A fixed rule can often handle tasks such as routing an approval. AI can help when a task involves reading documents, classifying messages or drafting a response for someone to check.</p>
+        </details>
+        <details>
+          <summary>Will you need access to our systems?<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p>No access is needed for the initial review. A general description is enough. Please leave out passwords, customer details and confidential information.</p>
+        </details>
+      </div>
+
+      <div data-panel="review" data-title="Request a workflow review" hidden>
+        <div class="request">
+          <p>Describe one task you’d like to simplify. We’ll look into it and reply by email.</p>
+          <!-- Replace YOUR_FORM_ID with the ID of your Formspree form (formspree.io). -->
+          <form id="review-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="hidden" name="_subject" value="New workflow review request">
+            <div class="field-row">
+              <label>Your name
+                <input name="name" autocomplete="name" required maxlength="100" pattern=".*\S.*">
+              </label>
+              <label>Work email
+                <input name="email" type="email" autocomplete="email" required maxlength="254">
+              </label>
+            </div>
+            <label>Company name or website
+              <input name="business" autocomplete="organization" required maxlength="180" pattern=".*\S.*">
+            </label>
+            <label>Which tools do you use? <span>(optional)</span>
+              <input name="tools" placeholder="Outlook, Excel, Xero…" maxlength="250">
+            </label>
+            <label>What do you do manually, and how often?
+              <textarea name="workflow" required maxlength="2000" rows="3" placeholder="Every week we copy orders from emails into a spreadsheet…"></textarea>
+            </label>
+            <input type="text" name="_gotcha" hidden autocomplete="off" tabindex="-1" aria-hidden="true">
+            <p class="privacy">We’ll use your details only to review and respond to this enquiry. Please leave out passwords and sensitive information.</p>
+            <p role="alert" id="form-error" hidden></p>
+            <button type="submit" class="button primary">
+              <svg class="spinner" hidden xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+              <span class="label">Send request</span>
+            </button>
+          </form>
+        </div>
+        <div class="confirmation" role="status" hidden>
+          <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <p>Thanks for sharing your workflow. We’ll look into the tools you use and email you with our initial thoughts or any follow-up questions.</p>
+          <button type="button" class="button primary" data-close>Done</button>
+        </div>
+      </div>
+
+      <button type="button" class="button primary panel-action" data-open="review">Request a review</button>
+    </div>
+  </dialog>
+</body>
+</html>
